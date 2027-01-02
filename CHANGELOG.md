@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.4.1](https://github.com/k1LoW/mackerel-plugin-prometheus-exporter/compare/v0.4.0...v0.4.1) - 2027-01-02
+
+- Fix golangci-lint config and gosec version for CI by @k1LoW in https://github.com/k1LoW/mackerel-plugin-prometheus-exporter/pull/13
+- Bump golang.org/x/text from 0.9.0 to 0.39.0 by @dependabot[bot] in https://github.com/k1LoW/mackerel-plugin-prometheus-exporter/pull/12
+
 ## [v0.4.0](https://github.com/k1LoW/mackerel-plugin-prometheus-exporter/compare/v0.3.1...v0.4.0) - 2023-05-25
 - Support OpenMetrics format by @matsuu in https://github.com/k1LoW/mackerel-plugin-prometheus-exporter/pull/7
 - Update pkgs by @k1LoW in https://github.com/k1LoW/mackerel-plugin-prometheus-exporter/pull/8
